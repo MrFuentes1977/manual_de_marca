@@ -1,0 +1,138 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('https://i.ibb.co/2Fgm6yh/marvel-birthday-final.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #333;
+}
+
+header {
+    background-color: rgba(41, 53, 93, 0.9);
+    padding: 20px;
+    text-align: center;
+}
+
+h1, h2, h3 {
+    margin: 0;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 4em;
+    color: #F25D07;
+}
+
+/* --- Estilos para la barra de navegación tipo Marvel --- */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+nav li a {
+    color: #F2F2F2;
+    background-color: #BF2626;
+    border: 3px solid #F2F2F2;
+    text-decoration: none;
+    font-size: 1.2em;
+    padding: 5px 15px;
+    transition: background-color 0.3s, border-color 0.3s;
+    font-family: 'Bebas Neue', sans-serif;
+}
+
+nav li a:hover {
+    background-color: #F2F2F2;
+    color: #BF2626;
+    border-color: #BF2626;
+}
+/* --- Fin de los estilos para la barra de navegación --- */
+
+/* --- Estilos para la nueva maquetación del main --- */
+main {
+    margin: 20px;
+}
+
+#principal {
+    width: 90%;
+    margin: 0 auto;
+    background-color: rgba(255, 255, 255, 0.7);
+    padding: 20px;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    gap: 20px;
+    text-align: center;
+}
+
+h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    color: #FFFFFF; /* Texto en blanco para contraste */
+    font-size: 3.5em; /* Tamaño grande para que se aprecie el borde */
+    text-shadow: 
+        -2px -2px 0 #F25D07,
+        2px -2px 0 #F25D07,
+        -2px 2px 0 #F25D07,
+        2px 2px 0 #F25D07; /* Crea el efecto de borde */
+    padding: 10px;
+}
+
+#auspiciantes {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    place-items: center;
+}
+
+#auspiciantes img {
+    width: 60%;
+    height: auto;
+    object-fit: contain;
+}
+
+.stream {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    place-items: center;
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.participar a {
+    color: #F2F2F2;
+    background-color: #29355D;
+    text-decoration: none;
+    padding: 10px 20px;
+    border: 2px solid #BF2626;
+    border-radius: 5px;
+}
+
+/* --- Estilos para el footer --- */
+footer {
+    background-image: none;
+    background-color: rgba(41, 53, 93, 0.9);
+    color: #F2F2F2;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+}
+
+footer::before {
+    display: none;
+}
+
+footer p {
+    margin: 0;
+    position: relative;
+    z-index: 1;
+}
